@@ -12,6 +12,8 @@ TODO
 Branches should always show the issue type as well as the issue number and a short description of the problem.
 <type>/<no>-<desc> (ex. feature/46-remove-google-analytics)
 
+### Naming the PR ###
+Pull Requests should be named like the issue worked.
 
 ## Getting your changes published in the official branches
 
