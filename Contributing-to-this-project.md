@@ -20,8 +20,10 @@ Pull Requests should be named like the issue worked on.
 This project follows a simple rule of branching. Each feature/bugfix or any other change needs to be pushed to a new branch referring to an issue within the issues page.
 
 For that purpose two branches are kept alive by the maintainers, which are
- - master (The current version running on the production system. Only administrators are allowed to push updates on this branch)
- - develop (The current development version running on the development system and deployed nightly. Everybody is allowed to open PRs for their changes to get merged back in here)
+ - **_master_**(The current version running on the production system. Only administrators are allowed to push updates on this branch)
+ - **_develop_*** (The current development version running on the development system and deployed nightly. Everybody is allowed to open PRs for their changes to get merged back in here)
+
+*) This is the default branch when cloning the project
 
 The default workflow is as follows:
  1. Fork the project
