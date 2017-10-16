@@ -13,7 +13,7 @@ Branches should always show the issue type as well as the issue number and a sho
 <type>/<no>-<desc> (ex. feature/46-remove-google-analytics)
 
 ### Naming the PR ###
-Pull Requests should be named like the issue worked.
+Pull Requests should be named like the issue worked on.
 
 ## Getting your changes published in the official branches
 
