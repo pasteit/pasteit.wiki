@@ -1,0 +1,31 @@
+# Contributing
+
+First off, we want to thank you for your interest in helping this project grow and be kept alive. To make sure all additions maintain a certain quality and the code stays up-to-par we ask you the read the following before submitting any new features/bugfixes etc.
+
+## Code Style & Naming Conventions
+
+### Code Style ###
+
+TODO
+
+### Naming new branches ###
+Branches should always show the issue type as well as the issue number and a short description of the problem.
+<type>/<no>-<desc> (ex. feature/46-remove-google-analytics)
+
+
+## Getting your changes published in the official branches
+
+This project follows a simple rule of branching. Each feature/bugfix or any other change needs to be pushed to a new branch referring to an issue within the issues page.
+
+For that purpose two branches are kept alive by the maintainers, which are
+ - master (The current version running on the production system. Only administrators are allowed to push updates on this branch)
+ - develop (The current development version running on the development system and deployed nightly. Everybody is allowed to open PRs for their changes to get merged back in here)
+
+The default workflow is as follows:
+ 1. Fork the project
+ 2. Make your changes to a respective branch branching from develop (ex. feature/46-remove-google-analytics)
+ 3. Push your changes to your fork
+ 4. Create a PR on this project to have your changes merged into the develop branch+
+ 5. Await the review
+
+Reviews can only be done and therefore approved by one of the administrators. If your changes are good enough and do solve the problems stated in the issue they will get merged back to the develop branch.
