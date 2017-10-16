@@ -25,7 +25,9 @@ The default workflow is as follows:
  1. Fork the project
  2. Make your changes to a respective branch branching from develop (ex. feature/46-remove-google-analytics)
  3. Push your changes to your fork
- 4. Create a PR on this project to have your changes merged into the develop branch+
+ 4. Create a PR on this project to have your changes merged into the develop branch
+   4.1 When opening a PR please name it as stated in section Naming Conventions
+   4.2 Please add a "Resolves #<issue>" to the body of the PR to link the issue you worked on
  5. Await the review
 
 Reviews can only be done and therefore approved by one of the administrators. If your changes are good enough and do solve the problems stated in the issue they will get merged back to the develop branch.
